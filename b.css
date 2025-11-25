@@ -1,0 +1,241 @@
+ body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, hsl(45, 4%, 80%) 0%, hsl(314, 50%, 77%) 100%);
+            font-family: Arial, sans-serif;
+        }
+        
+        .container {
+            position: relative;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .bunny {
+            position: relative;
+            width: 200px;
+            height: 250px;
+        }
+        
+        .ear {
+            position: absolute;
+            width: 30px;
+            height: 80px;
+            background: #fff;
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            top: -60px;
+        }
+        
+        .ear.left {
+            left: 45px;
+            transform: rotate(-15deg);
+            animation: wiggle-left 2s ease-in-out infinite;
+        }
+        
+        .ear.right {
+            right: 45px;
+            transform: rotate(15deg);
+            animation: wiggle-right 2s ease-in-out infinite;
+        }
+        
+        .ear-inner {
+            position: absolute;
+            width: 18px;
+            height: 50px;
+            background: #ffb6c1;
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            top: 10px;
+            left: 6px;
+        }
+        
+        @keyframes wiggle-left {
+            0%, 100% { transform: rotate(-15deg); }
+            50% { transform: rotate(-20deg); }
+        }
+        
+        @keyframes wiggle-right {
+            0%, 100% { transform: rotate(15deg); }
+            50% { transform: rotate(20deg); }
+        }
+        
+
+        .head {
+            position: absolute;
+            width: 140px;
+            height: 140px;
+            background: #fff;
+            border-radius: 50%;
+            top: 0;
+            left: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+
+        .eye {
+            position: absolute;
+            width: 12px;
+            height: 18px;
+            background: #333;
+            border-radius: 50%;
+            top: 50px;
+            animation: blink 4s infinite;
+        }
+        
+        .eye.left { left: 40px; }
+        .eye.right { right: 40px; }
+        
+        @keyframes blink {
+            0%, 48%, 52%, 100% { height: 18px; }
+            50% { height: 2px; }
+        }
+
+        .nose {
+            position: absolute;
+            width: 12px;
+            height: 8px;
+            background: #ff69b4;
+            border-radius: 50%;
+            top: 75px;
+            left: 64px;
+        }
+        
+
+        .cheek {
+            position: absolute;
+            width: 25px;
+            height: 20px;
+            background: #ffb6c1;
+            border-radius: 50%;
+            top: 80px;
+            opacity: 0.6;
+        }
+        
+        .cheek.left { left: 20px; }
+        .cheek.right { right: 20px; }
+        
+        .smile {
+            position: absolute;
+            width: 40px;
+            height: 20px;
+            border: 2px solid #333;
+            border-top: none;
+            border-radius: 0 0 40px 40px;
+            top: 80px;
+            left: 50px;
+        }
+        
+        .body {
+            position: absolute;
+            width: 120px;
+            height: 130px;
+            background: #fff;
+            border-radius: 50%;
+            top: 120px;
+            left: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .arm {
+            position: absolute;
+            width: 35px;
+            height: 70px;
+            background: #fff;
+            border-radius: 50%;
+            top: 140px;
+        }
+        
+        .arm.left {
+            left: 20px;
+            transform: rotate(-30deg);
+        }
+        
+        .arm.right {
+            right: 20px;
+            transform: rotate(30deg);
+        }
+        
+        .heart {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background: #ff1744;
+            top: 180px;
+            left: 70px;
+            transform: rotate(-45deg);
+            animation: heartbeat 1.5s ease-in-out infinite;
+            box-shadow: 0 5px 20px rgba(255, 23, 68, 0.4);
+        }
+        
+        .heart::before,
+        .heart::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background: #ff1744;
+            border-radius: 50%;
+        }
+        
+        .heart::before {
+            left: -30px;
+        }
+        
+        .heart::after {
+            top: -30px;
+        }
+        
+        @keyframes heartbeat {
+            0%, 100% { transform: rotate(-45deg) scale(1); }
+            25% { transform: rotate(-45deg) scale(1.1); }
+            50% { transform: rotate(-45deg) scale(1); }
+        }
+        
+        .foot {
+            position: absolute;
+            width: 40px;
+            height: 25px;
+            background: #fff;
+            border-radius: 50%;
+            top: 230px;
+        }
+        
+        .foot.left { left: 40px; }
+        .foot.right { right: 40px; }
+        
+        .text {
+            position: absolute;
+            top: 280px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            white-space: nowrap;
+        }
+        
+        .hello {
+            font-size: 32px;
+            font-weight: bold;
+            color: #ff1744;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 10px;
+            animation: wave 2s ease-in-out infinite;
+        }
+        
+        .love {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff69b4;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+        }
+        
+        @keyframes wave {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-5px); }
+        }
